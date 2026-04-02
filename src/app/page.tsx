@@ -119,16 +119,28 @@ export default function Home() {
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,8,14,0.08),rgba(6,8,14,0.04)_60%,rgba(6,8,14,0.16)_100%)]" />
 
             <nav className="absolute right-[4.5%] top-[3.7%] flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.14em] text-white/95 sm:text-[13px]">
-              <a href="#sobre" className="rounded-full px-2 py-1 hover:text-pink-300">
+              <a
+                href="#sobre"
+                className="rounded-full px-2 py-1 hover:text-pink-300"
+              >
                 Sobre
               </a>
-              <a href="#projetos" className="rounded-full px-2 py-1 hover:text-pink-300">
+              <a
+                href="#projetos"
+                className="rounded-full px-2 py-1 hover:text-pink-300"
+              >
                 Projetos
               </a>
-              <a href="#tecnologias" className="rounded-full px-2 py-1 hover:text-pink-300">
+              <a
+                href="#tecnologias"
+                className="rounded-full px-2 py-1 hover:text-pink-300"
+              >
                 Tecnologias
               </a>
-              <a href="#contato" className="rounded-full px-2 py-1 hover:text-pink-300">
+              <a
+                href="#contato"
+                className="rounded-full px-2 py-1 hover:text-pink-300"
+              >
                 Contato
               </a>
               <button
@@ -262,8 +274,7 @@ export default function Home() {
             <p className="mt-4 text-sm leading-7 text-white/76">
               Formado em Analise de Sistemas, com foco em engenharia e
               arquitetura de software, requisitos funcionais e banco de dados.
-              Gosto de codigo limpo, sistemas bem pensados e problemas
-              dificeis.
+              Gosto de codigo limpo, sistemas bem pensados e problemas dificeis.
             </p>
             <div className="relative mt-5 h-[110px] overflow-hidden rounded-[12px] border border-fuchsia-300/22">
               <Image
